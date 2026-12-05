@@ -1,0 +1,25 @@
+{
+  "Type": "Chaining",
+  "ChainId": "Slocgorm_Hollywand",
+  "Next": [
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Stick",
+        "ItemAnimationId": "SwingLeft"
+      },
+      "Next": "Slocgorm_Hollywand_Snowball_Cast",
+      "RunTime": 0.117
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Stick",
+        "ItemAnimationId": "SwingRight"
+      },
+      "Next": "Slocgorm_Hollywand_Snowball_Cast",
+      "RunTime": 0.117
+    }
+  ],
+  "ChainingAllowance": 0.7
+}

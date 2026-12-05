@@ -1,0 +1,74 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemAnimationId": "StabDashCharged",
+    "LocalSoundEventId": "SFX_Deployable_Totem_Heal_Spawn",
+    "WorldSoundEventId": "SFX_Deployable_Totem_Heal_Spawn"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0,
+  "Next": {
+    "Type": "Parallel",
+    "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "ApplyForce",
+            "Direction": {
+              "X": 0,
+              "Z": -1
+            },
+            "AdjustVertical": true,
+            "WaitForGround": false,
+            "Force": 30,
+            "ChangeVelocityType": "Set",
+            "VelocityConfig": {
+              "AirResistance": 0.97,
+              "AirResistanceMax": 0.96,
+              "GroundResistance": 0.94,
+              "GroundResistanceMax": 0.82,
+              "Threshold": 3.0,
+              "Style": "Exp"
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "ApplyEffect",
+            "EffectId": "Slocgorm_Hollywand_Protection"
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Replace",
+            "DefaultValue": {
+              "Interactions": [
+                "Slocogrm_Hollywand_Dash_Effect"
+              ]
+            },
+            "Var": "Sword_Stab_Dash_Charged_Effect"
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "ChangeStat",
+            "StatModifiers": {
+              "Health": 10
+            },
+            "ValueType": "Percent",
+            "Effects": {
+              "WorldSoundEventId": "SFX_Potion_Drink_Success_02"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

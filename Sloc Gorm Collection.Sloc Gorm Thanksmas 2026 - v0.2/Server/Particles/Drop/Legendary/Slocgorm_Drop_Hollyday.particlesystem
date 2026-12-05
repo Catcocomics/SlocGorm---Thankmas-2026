@@ -1,0 +1,53 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Slocgorm_Drop_Hollyday_Ground",
+      "StartDelay": 0.5,
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": 0.05
+      }
+    },
+    {
+      "SpawnerId": "Slocgorm_Drop_Hollyday_Vortex",
+      "PositionOffset": {
+        "Y": 0.1
+      },
+      "StartDelay": 0.55
+    },
+    {
+      "SpawnerId": "Slocgorm_Drop_Hollyday_Glow",
+      "StartDelay": 0.5
+    },
+    {
+      "SpawnerId": "Slocgorm_Drop_Hollyday_Smoke",
+      "StartDelay": 0.6,
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Slocgorm_Drop_Hollyday_Ray_Center",
+      "StartDelay": 0.5,
+      "PositionOffset": {
+        "Y": 1.1
+      }
+    },
+    {
+      "SpawnerId": "Slocgorm_Drop_Hollyday_Ray",
+      "StartDelay": 0.2,
+      "PositionOffset": {
+        "Y": 1.2
+      }
+    },
+    {
+      "SpawnerId": "Slocgorm_Drop_Hollyday_Sparks_Stars",
+      "StartDelay": 0.3
+    },
+    {
+      "SpawnerId": "Slocgorm_Drops_Hollyday_Sparks_Dark",
+      "StartDelay": 0.2
+    }
+  ],
+  "CullDistance": 30.0
+}

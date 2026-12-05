@@ -1,0 +1,33 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Slocgorm_Holly_Wand_Leaves",
+      "RotationOffset": {
+        "Yaw": 0,
+        "Pitch": 180,
+        "Roll": 0
+      },
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Slocgorm_Holly_Wand_Stars",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Slocgorm_Holly_Wand_Shine",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    }
+  ]
+}

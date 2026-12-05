@@ -1,0 +1,15 @@
+{
+  "QualityValue": 4,
+  "ItemTooltipTexture": "UI/ItemQualities/Tooltips/ItemTooltipSlocgormHollyday.png",
+  "ItemTooltipArrowTexture": "UI/ItemQualities/Tooltips/ItemTooltipSlocgormHollydayArrow.png",
+  "SlotTexture": "UI/ItemQualities/Slots/SlotSlocgormHollyday.png",
+  "BlockSlotTexture": "UI/ItemQualities/Slots/SlotSlocgormHollyday.png",
+  "SpecialSlotTexture": "UI/ItemQualities/Slots/SlotSlocgormHollyday.png",
+  "TextColor": "#e00000",
+  "LocalizationKey": "server.general.qualities.Slocgorm_Holly_Day",
+  "VisibleQualityLabel": true,
+  "RenderSpecialSlot": true,
+  "ItemEntityConfig": {
+    "ParticleSystemId": "Slocgorm_Drop_Hollyday"
+  }
+}

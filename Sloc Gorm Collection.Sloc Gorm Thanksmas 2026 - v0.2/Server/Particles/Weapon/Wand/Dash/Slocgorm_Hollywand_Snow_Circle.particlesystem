@@ -1,0 +1,14 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Slocgorm_Hollywand_Snow_AoE_Bright"
+    },
+    {
+      "SpawnerId": "Slocgorm_Hollywand_Snow_AoE_Alpha"
+    },
+    {
+      "SpawnerId": "Slocgorm_Hollywand_Snow_AoE_Sparks"
+    }
+  ],
+  "BoundingRadius": 10
+}

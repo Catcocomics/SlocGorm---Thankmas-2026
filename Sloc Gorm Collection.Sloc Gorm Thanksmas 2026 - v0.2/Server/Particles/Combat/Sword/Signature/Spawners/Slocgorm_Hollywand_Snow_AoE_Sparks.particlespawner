@@ -1,0 +1,138 @@
+{
+  "RenderMode": "Erosion",
+  "EmitOffset": {
+    "Y": {
+      "Min": 0.0,
+      "Max": 0.1
+    },
+    "Z": {
+      "Min": 1.5,
+      "Max": 2.5
+    },
+    "X": {
+      "Max": 2.5,
+      "Min": 1.5
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": false,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1.0,
+  "TrailSpawnerRotationMultiplier": 1.0,
+  "MaxConcurrentParticles": 70,
+  "ParticleLifeSpan": {
+    "Min": 0.4,
+    "Max": 0.4
+  },
+  "SpawnRate": {
+    "Min": 120.0,
+    "Max": 120.0
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Ice/SnowParticle2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          },
+          "Y": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Opacity": 0.8,
+        "Color": "#61c9ff"
+      },
+      "30": {
+        "Opacity": 1.0,
+        "Scale": {
+          "Y": {
+            "Min": 1.0,
+            "Max": 1.0
+          },
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        }
+      },
+      "80": {},
+      "90": {},
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "Y": {
+            "Max": 1.0,
+            "Min": 1.0
+          },
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        },
+        "Color": "#cafffe"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.2,
+          "Max": 0.5
+        }
+      },
+      "Opacity": 0.8,
+      "Color": "#cafffe",
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Rotation": {
+        "Z": {
+          "Min": -360.0,
+          "Max": 360.0
+        }
+      }
+    }
+  },
+  "SpawnBurst": false,
+  "UseEmitDirection": true,
+  "Attractors": [
+    {
+      "RadialTangentAcceleration": 20,
+      "DampingMultiplier": {
+        "X": 0.4,
+        "Y": 0.4,
+        "Z": 0.4
+      },
+      "RadialAcceleration": -10,
+      "RadialAxis": {
+        "Y": 1.0,
+        "Z": 1,
+        "X": 1
+      }
+    }
+  ],
+  "LifeSpan": 1
+}

@@ -1,0 +1,31 @@
+{
+  "Type": "Charging",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Wand",
+    "ItemAnimationId": "CastLeftCharging"
+  },
+  "AllowIndefiniteHold": false,
+  "Next": {
+    "0": "Slocgorm_Hollywand_Snowball_Chain",
+    "1": {
+      "Type": "StatsCondition",
+      "Costs": {
+        "Mana": 12
+      },
+      "Failed": "Slocgorm_Hollywand_Snowball_Chain",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          {
+            "Type": "ChangeStat",
+            "StatModifiers": {
+              "Mana": -12
+            }
+          },
+          "Slocgorm_Hollywand_Dash_Charged"
+        ]
+      }
+    }
+  },
+  "Failed": "Wand_Cast_Fail"
+}

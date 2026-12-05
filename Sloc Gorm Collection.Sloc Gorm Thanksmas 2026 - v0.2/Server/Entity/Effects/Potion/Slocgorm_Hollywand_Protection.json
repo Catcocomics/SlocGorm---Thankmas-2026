@@ -1,0 +1,27 @@
+{
+  "OverlapBehavior": "Overwrite",
+  "Duration": 5,
+  "RemovalBehavior": "Duration",
+  "Infinite": false,
+  "DamageResistance": {
+    "Fall": [
+      {
+        "CalculationType": "Percent",
+        "Amount": 1
+      }
+    ]
+  },
+  "ApplicationEffects": {
+    "EntityBottomTint": "#ffc900",
+    "EntityTopTint": "#ffffff",
+    "Particles": [
+      {
+        "SystemId": "Slocgorm_Holly_Wand",
+        "TargetNodeName": "Hip",
+        "PositionOffset": {
+          "Y": 1
+        }
+      }
+    ]
+  }
+}

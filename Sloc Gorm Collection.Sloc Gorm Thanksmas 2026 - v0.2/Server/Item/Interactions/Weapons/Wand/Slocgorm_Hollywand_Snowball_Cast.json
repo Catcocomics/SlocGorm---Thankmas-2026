@@ -1,0 +1,57 @@
+{
+  "Type": "StatsCondition",
+  "Costs": {
+    "Mana": 6
+  },
+  "Failed": "Wand_Cast_Fail",
+  "Next": {
+    "Type": "Parallel",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "RunTime": 0.3,
+            "Effects": {
+              "Particles": [
+                {
+                  "PositionOffset": {
+                    "X": 1.5,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "RotationOffset": {
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "Yaw": -90
+                  },
+                  "TargetNodeName": "Handle",
+                  "SystemId": "Ice_Staff"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "ChangeStat",
+            "StatModifiers": {
+              "Mana": -6
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Projectile",
+            "RunTime": 0.15,
+            "Config": "Slocgorm_Snowman_Ball"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "LocalSoundEventId": "SFX_Wand_Ice_Shoot",
+    "WorldSoundEventId": "SFX_Wand_Ice_Shoot",
+    "ItemPlayerAnimationsId": "Stick",
+    "ItemAnimationId": "Stab"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0,
+  "Next": {
+    "Type": "Parallel",
+    "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "ApplyEffect",
+            "EffectId": "Slocgorm_Transmog_Snowman"
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Replace",
+            "DefaultValue": {
+              "Interactions": [
+                "Slocgorm_Hollywand_Freeze_Effect"
+              ]
+            },
+            "Var": "Sword_Stab_Dash_Charged_Effect"
+          }
+        ]
+      }
+    ]
+  }
+}

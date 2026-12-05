@@ -1,0 +1,30 @@
+
+# === Thanksmas 2026 ===
+
+# --- Consumables ---
+
+items.Slocgorm_Tart_Sol.name = Solstice Tart
+items.Slocgorm_Tart_Sol.description = <i>A Slocgorm-style fruit tart topped with crust patterned in the image of the Sun. \nThese tarts are traditionally made with spiced medlar as the main ingredient, though apple and cinnamon work as substitues in a pinch.</i> \n\nInstantly restores <color is="#ffffff">5%</color> health and grants:\n\n• <color is="#ffffff">Health Regen III</color>\n• <color is="#ffffff">Stamina Boost III</color>\n\nDuration: <color is="#ffffff">6:00</color>
+
+items.Slocgorm_Cawl.name = Lamb Cawl
+items.Slocgorm_Cawl.description = <i>Slocgorm is well known for its lush vegitation, snowy winters, and herds of valley sheep. Naturally, this aggricultural concoction lends itself to a hearty lamb broth full of roots and veggies.</i> \n\nInstantly restores <color is="#ffffff">5%</color> health and grants:\n\n• <color is="#ffffff">Health Regen III</color>\n• <color is="#ffffff">Health Boost III</color>\n\nDuration: <color is="#ffffff">6:00</color>
+
+items.Slocgorm_Cider_Mulled.name = Mulled Cider
+items.Slocgorm_Cider_Mulled.description = <i>An earthen mug of cider, spiced and warmed slowly. \nBeverages like this are often brewed and spiced with medlar fruit in Slocgorm.</i> \n\nInstantly restores <color is="#ffffff">50%</color> mana and grants:\n\n• <color is="#ffffff">Health Regen I</color>\n• <color is="#ffffff">Stamina Boost I</color>\n\nDuration: <color is="#ffffff">6:00</color>
+
+
+# --- Equipment ---
+
+items.Slocgorm_Holly_Wand.name = Holly Wand
+items.Slocgorm_Holly_Wand.description = <i>A ceremonial wand adorned with celestial symbols, immortalized sprigs of holly, and wrapped in green ribbon with a large glowing Sun as the focus.</i> \n\nPrimary: \nHurls a magic snowball for <color is="#205fff">6 Mana</color> that temporarily transmogrifies people into snowmen. \nCharge: Conjures a circle of star light that propels the caster in the direction they are looking for <color is="#205fff">12 Mana</color>. \n\nSecondary: \nTransmogrifies self into a snowman. \nCharge: Thaws self out of snowman form.\n\n<i><color is="#5ED4FF">As the land of Sloc Gorm is blanketed in snow and ice, the halls of the castle run quiet with naught but the echoes of flames crackling away in many hearths. \nThe longest nights are upon us, and so as the world slows into a frigid slumber, we are meant to slow with it to rest and reflect upon our selves in the icy reflection of time's endless march.</color></i>
+
+
+# --- Qualities ---
+
+general.qualities.Slocgorm_Holly_Day = Winter Solstice
+
+
+
+
+
+

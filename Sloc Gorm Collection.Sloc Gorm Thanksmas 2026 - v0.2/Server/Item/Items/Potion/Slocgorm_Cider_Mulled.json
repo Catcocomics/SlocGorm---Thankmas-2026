@@ -1,0 +1,123 @@
+{
+  "Parent": "Potion_Template",
+  "TranslationProperties": {
+    "Name": "server.items.Slocgorm_Cider_Mulled.name",
+    "Description": "server.items.Slocgorm_Cider_Mulled.description"
+  },
+  "Quality": "Slocgorm_Hollyday",
+  "ItemLevel": 15,
+  "Icon": "Icons/ItemsGenerated/Slocgorm_Mulled_Cider.png",
+  "IconProperties": {
+    "Scale": 0.9,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -9
+    ]
+  },
+  "Recipe": {
+    "KnowledgeRequired": false,
+    "Input": [
+      {
+        "ItemId": "Potion_Empty",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Plant_Fruit_Apple",
+        "Quantity": 2
+      },
+      {
+        "Quantity": 4,
+        "ResourceTypeId": "Fruits"
+      },
+      {
+        "ItemId": "Ingredient_Spices",
+        "Quantity": 2
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Alchemybench",
+        "Type": "Crafting",
+        "Categories": [
+          "Alchemy_Potions"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 1
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Potion_Health"
+  },
+  "InteractionVars": {
+    "RemoveEffect": {
+      "Interactions": [
+        {
+          "Type": "Simple"
+        }
+      ]
+    },
+    "Effect": {
+      "Interactions": [
+        {
+          "Type": "ApplyEffect",
+          "EffectId": "Slocgorm_Instant_Mana_Cider"
+        },
+        "HealthRegen_TierCheck_T1",
+        "FruitVeggie_TierCheck_T1"
+      ]
+    },
+    "ConsumeCooldown": {
+      "Interactions": [
+        {
+          "Type": "TriggerCooldown",
+          "Cooldown": {
+            "Id": "Slocgorm_Cider_Mulled",
+            "Cooldown": 5
+          }
+        }
+      ]
+    },
+    "ConsumeSFX": {
+      "Interactions": [
+        {
+          "Parent": "Consume_SFX",
+          "Effects": {
+            "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+          }
+        }
+      ]
+    },
+    "ConsumedSFX": {
+      "Interactions": [
+        {
+          "Parent": "Consumed_SFX",
+          "Effects": {
+            "LocalSoundEventId": "SFX_Potion_Drink_Success"
+          }
+        }
+      ]
+    }
+  },
+  "BlockType": {
+    "CustomModel": "Items/Thanksmas/Slocgorm_Cider_Mulled.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Thanksmas/Slocgorm_Cider_Mulled.png",
+        "Weight": 1
+      }
+    ],
+    "BlockParticleSetId": "GlassMagic",
+    "ParticleColor": "#ffa830",
+    "Light": {
+      "Color": "#210"
+    },
+    "TextureComputedColor": "#3d663d"
+  },
+  "DropOnDeath": true
+}

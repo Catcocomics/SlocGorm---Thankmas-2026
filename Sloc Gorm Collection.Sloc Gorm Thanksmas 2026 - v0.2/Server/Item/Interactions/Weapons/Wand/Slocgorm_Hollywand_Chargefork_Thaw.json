@@ -1,0 +1,13 @@
+{
+  "Type": "Charging",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Wand",
+    "ItemAnimationId": "CastLeftCharging"
+  },
+  "AllowIndefiniteHold": false,
+  "Next": {
+    "0": "Slocgorm_Hollywand_Freeze",
+    "0.5": "Slocgorm_Hollywand_Thaw"
+  },
+  "Failed": "Wand_Cast_Fail"
+}

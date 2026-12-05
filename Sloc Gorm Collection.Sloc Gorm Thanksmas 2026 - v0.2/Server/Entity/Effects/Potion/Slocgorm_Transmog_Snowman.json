@@ -1,0 +1,23 @@
+{
+  "StatusEffectIcon": "UI/StatusEffects/Slocgorm_Snowman.png",
+  "OverlapBehavior": "Overwrite",
+  "Duration": 60,
+  "ModelChange": "Slocgorm_Snowman",
+  "ApplicationEffects": {
+    "WorldSoundEventId": "SFX_Snow_Break",
+    "Particles": [
+      {
+        "SystemId": "Block_Break_Snow",
+        "TargetNodeName": "Hip",
+        "Scale": 2
+      }
+    ]
+  },
+  "RemovalBehavior": "Duration",
+  "Infinite": false,
+  "Debuff": false,
+  "StatModifiers": {
+    "Health": 1
+  },
+  "DamageCalculatorCooldown": 0.2
+}

@@ -1,0 +1,11 @@
+{
+  "Interactions": [
+    "Slocgorm_Hollywand_Chargefork_Thaw"
+  ],
+  "RequireNewClick": true,
+  "Cooldown": {
+    "Id": "Slocgorm_Hollywand",
+    "Cooldown": 0.2
+  },
+  "ClickQueuingTimeout": 0.5
+}

@@ -1,0 +1,21 @@
+{
+  "Group": "Sloc Gorm Collection",
+  "Name": "Sloc Gorm Thanksmas 2026 - v0.2",
+  "Version": "0.2.0",
+  "Description": "Thanksmas Modjam 2026 mod that brings the Holly Wand - a Sloc Gorm magic toy to celebrate the yearly rebirth of the Sun.",
+  "Authors": [
+    {
+      "Name": "Catcocomics",
+      "Email": "",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "ServerVersion": ">=0.7.7 <0.8.0",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}

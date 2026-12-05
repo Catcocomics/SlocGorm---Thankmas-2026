@@ -1,0 +1,103 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Slocgorm_Cawl.name",
+    "Description": "server.items.Slocgorm_Cawl.description"
+  },
+  "Parent": "Template_Food",
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "Quality": "Slocgorm_Hollyday",
+  "Icon": "Icons/ItemsGenerated/Slocgorm_Cawl.png",
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Thanksmas/Slocgorm_Cawl.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#ca923f",
+    "TextureComputedColor": "#9F8465",
+    "CustomModel": "Items/Thanksmas/Slocgorm_Cawl.blockymodel"
+  },
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Plant_Crop_Potato_Item",
+        "Quantity": 2
+      },
+      {
+        "Quantity": 2,
+        "ResourceTypeId": "Vegetables"
+      },
+      {
+        "Quantity": 2,
+        "ResourceTypeId": "Meats"
+      },
+      {
+        "ItemId": "Ingredient_Spices",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Cookingbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Baked"
+        ]
+      }
+    ],
+    "TimeSeconds": 5
+  },
+  "InteractionVars": {
+    "Consume_Charge": {
+      "Interactions": [
+        {
+          "Parent": "Consume_Charge_Food_T1_Inner",
+          "Effects": {
+            "Particles": [
+              {
+                "SystemId": "Food_Eat",
+                "Color": "#A55319",
+                "TargetNodeName": "Mouth",
+                "TargetEntityPart": "Entity"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "Effect": {
+      "Interactions": [
+        {
+          "Type": "ApplyEffect",
+          "EffectId": "Food_Instant_Heal_T1"
+        },
+        "HealthRegen_TierCheck_T3",
+        "Meat_TierCheck_T3"
+      ]
+    }
+  },
+  "ItemLevel": 15,
+  "MaxStack": 25,
+  "DropOnDeath": true,
+  "Utility": {
+    "Compatible": true,
+    "Usable": false
+  },
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -6
+    ]
+  }
+}
